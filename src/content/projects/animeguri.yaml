@@ -1,0 +1,14 @@
+title: Animeguri
+description: "Your anime shelf on the desktop, synced with AniList: the season's airing list, a weekly calendar, a drag-and-drop board, and it ticks off the episode on its own when you finish it in Stremio or VLC."
+tags:
+  - tauri
+  - react
+  - graphql
+repoUrl: https://github.com/Nyhz/animeguri
+deployUrl: ''
+downloadUrl: https://github.com/Nyhz/animeguri/releases/latest
+coverUrl: /projects/animeguri.webp
+order: 3
+year: '2026'
+role: ''
+status: ''
